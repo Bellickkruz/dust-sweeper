@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dust Sweeper: turn leftover tokens into USDC</title>
+  <meta name="description" content="Find small leftover token balances across Solana, Base, Arbitrum, Optimism and Polygon, and sweep them into USDC.">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <p class="brand"><span class="mark" aria-hidden="true">✦</span> Dust Sweeper</p>
+      <h1>Your wallet has crumbs.<br>Sweep them into USDC.</h1>
+      <p class="lede">Dust Sweeper finds the small leftover tokens scattered across your wallet and turns them into USDC, only on chains where a swap costs cents: Solana, Base, Arbitrum, Optimism and Polygon. Scam airdrops are flagged and never touched.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <form id="scan-form" class="card scan" novalidate>
+      <label for="address">Wallet address</label>
+      <div class="row">
+        <input id="address" name="address" autocomplete="off" spellcheck="false" placeholder="0x… or a Solana address">
+        <button type="submit" id="scan-btn">Scan wallet</button>
+      </div>
+      <p class="demos">No wallet handy? Try
+        <button type="button" class="link" data-demo="evm">Demo EVM wallet</button>,
+        <button type="button" class="link" data-demo="solana">Demo Solana wallet</button> or
+        <button type="button" class="link" data-demo="empty">Empty wallet</button>.
+      </p>
+      <fieldset class="thresholds">
+        <legend>Count a token as dust when it's worth between</legend>
+        <label>$ <input id="min" type="number" min="0" step="0.01" value="0.10" aria-label="Minimum value in USD"></label>
+        <span>and</span>
+        <label>$ <input id="max" type="number" min="0" step="0.01" value="10" aria-label="Maximum value in USD"></label>
+      </fieldset>
+      <p id="form-error" class="error" role="alert" hidden></p>
+    </form>
+
+    <section id="loading" class="card muted" hidden aria-live="polite">Scanning <span id="loading-chains"></span>…</section>
+
+    <section id="results" hidden>
+      <div class="summary">
+        <div class="stat"><p class="label">Ready to sweep</p><p class="big" id="total-usd">$0.00</p><p class="sub" id="total-count">0 tokens</p></div>
+        <div class="stat"><p class="label">Scam tokens flagged</p><p class="big" id="spam-count">0</p><p class="sub">left untouched</p></div>
+        <div class="stat"><p class="label">Wallet</p><p class="addr" id="wallet-addr"></p><p class="sub" id="source-note"></p></div>
+      </div>
+
+      <fieldset id="chain-filter" class="card chips">
+        <legend>Show chains</legend>
+      </fieldset>
+
+      <p id="chain-errors" class="warn" hidden></p>
+
+      <section class="card">
+        <h2>Sweepable dust</h2>
+        <p id="empty-state" class="muted" hidden>No dust found. Nothing on these chains is worth sweeping right now.</p>
+        <table id="sweep-table">
+          <thead><tr><th>Token</th><th>Chain</th><th class="num">Amount</th><th class="num">Value</th><th></th></tr></thead>
+          <tbody></tbody>
+          <tfoot><tr><th colspan="3">Total</th><th class="num" id="table-total">$0.00</th><th></th></tr></tfoot>
+        </table>
+      </section>
+
+      <section id="plan" class="card plan" hidden aria-live="polite"></section>
+
+      <section id="spam-section" class="card danger" hidden>
+        <h2>Scam tokens: don't touch</h2>
+        <p>These arrived uninvited. Their names push you to a website or "claim". Don't visit, approve or swap them.</p>
+        <ul id="spam-list"></ul>
+      </section>
+
+      <details class="card">
+        <summary>Everything else in this wallet (<span id="other-count">0</span>)</summary>
+        <table id="other-table">
+          <thead><tr><th>Token</th><th>Chain</th><th class="num">Value</th><th>Why it's skipped</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </details>
+    </section>
+
+    <section class="card how">
+      <h2>How sweeping works</h2>
+      <ol>
+        <li>Scan any wallet to see what's worth sweeping. This page never asks you to connect or sign anything.</li>
+        <li>Pick a token and click <strong>Plan sweep</strong> to see what you get back after network fees.</li>
+        <li>Click <strong>Sweep on Jumper</strong>. The swap opens filled in, and you approve it in your own wallet. The USDC lands in the same wallet.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="wrap foot">Built for the KaneCLI Online Hackathon. Every screen here is checked in a real browser by Kane CLI.</footer>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

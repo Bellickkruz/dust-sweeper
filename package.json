@@ -1,0 +1,17 @@
+{
+  "name": "dust-sweeper",
+  "version": "1.0.0",
+  "description": "Find leftover token dust on low-fee chains and sweep it into USDC. Verified end to end with Kane CLI.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node web/server.mjs",
+    "test": "node --test scripts/test.mjs",
+    "verify": "node scripts/verify.mjs",
+    "loop": "node scripts/loop.mjs"
+  },
+  "license": "MIT"
+}

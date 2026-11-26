@@ -1,0 +1,208 @@
+{
+ "note": "Fixed demo wallets so the app and Kane flows can run without real funds or network.",
+ "wallets": {
+  "0xd0570000000000000000000000000000000d0570": [
+   {
+    "chain": "base",
+    "address": "0x4ed4e862860bed51a9570b96d89af5e1b0efefed",
+    "symbol": "DEGEN",
+    "name": "Degen",
+    "decimals": 18,
+    "raw": "812400000000000000000",
+    "amount": "812.4",
+    "price": 0.0052,
+    "flagged": false
+   },
+   {
+    "chain": "base",
+    "address": "0x532f27101965dd16442e59d40670faf5ebb142e4",
+    "symbol": "BRETT",
+    "name": "Brett",
+    "decimals": 18,
+    "raw": "3100000000000000000",
+    "amount": "3.1",
+    "price": 0.061,
+    "flagged": false
+   },
+   {
+    "chain": "base",
+    "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "symbol": "USDC",
+    "name": "USD Coin",
+    "decimals": 6,
+    "raw": "1500000",
+    "amount": "1.5",
+    "price": 1,
+    "flagged": false
+   },
+   {
+    "chain": "base",
+    "address": "0x9a1d000000000000000000000000000000000bad",
+    "symbol": "CLAIM",
+    "name": "Visit claim-base.xyz to get 500 USDC",
+    "decimals": 18,
+    "raw": "500000000000000000000",
+    "amount": "500",
+    "price": null,
+    "flagged": true
+   },
+   {
+    "chain": "base",
+    "address": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
+    "symbol": "AERO",
+    "name": "Aerodrome",
+    "decimals": 18,
+    "raw": "40000000000000000000",
+    "amount": "40",
+    "price": 1.12,
+    "flagged": false
+   },
+   {
+    "chain": "arbitrum",
+    "address": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+    "symbol": "ARB",
+    "name": "Arbitrum",
+    "decimals": 18,
+    "raw": "2350000000000000000",
+    "amount": "2.35",
+    "price": 0.41,
+    "flagged": false
+   },
+   {
+    "chain": "arbitrum",
+    "address": "0xfc5a1a6eb076a2c7ad06ed22c90d7e710e35ad0a",
+    "symbol": "GMX",
+    "name": "GMX",
+    "decimals": 18,
+    "raw": "12000000000000000",
+    "amount": "0.012",
+    "price": 22,
+    "flagged": false
+   },
+   {
+    "chain": "arbitrum",
+    "address": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
+    "symbol": "PEPE",
+    "name": "Pepe",
+    "decimals": 18,
+    "raw": "3000000000000000000000",
+    "amount": "3000",
+    "price": 0.00001,
+    "flagged": false
+   },
+   {
+    "chain": "arbitrum",
+    "address": "0x1234560000000000000000000000000000abcdef",
+    "symbol": "MYST",
+    "name": "Mystery Token",
+    "decimals": 18,
+    "raw": "77000000000000000000",
+    "amount": "77",
+    "price": null,
+    "flagged": false
+   },
+   {
+    "chain": "optimism",
+    "address": "0x4200000000000000000000000000000000000042",
+    "symbol": "OP",
+    "name": "Optimism",
+    "decimals": 18,
+    "raw": "3400000000000000000",
+    "amount": "3.4",
+    "price": 0.88,
+    "flagged": false
+   },
+   {
+    "chain": "optimism",
+    "address": "0x9560e827af36c94d2ac33a39bce1fe78631088db",
+    "symbol": "VELO",
+    "name": "Velodrome",
+    "decimals": 18,
+    "raw": "500000000000000000",
+    "amount": "0.5",
+    "price": 0.07,
+    "flagged": false
+   },
+   {
+    "chain": "polygon",
+    "address": "0x7ceb23fd6bc0add59e62ac25578270cff1b9f619",
+    "symbol": "WETH",
+    "name": "Wrapped Ether",
+    "decimals": 18,
+    "raw": "1100000000000000",
+    "amount": "0.0011",
+    "price": 3000,
+    "flagged": false
+   },
+   {
+    "chain": "polygon",
+    "address": "0xbad0000000000000000000000000000000000bad",
+    "symbol": "USDT-REWARD",
+    "name": "$500 USDT reward",
+    "decimals": 6,
+    "raw": "500000000",
+    "amount": "500",
+    "price": null,
+    "flagged": false
+   }
+  ],
+  "DemoDust111111111111111111111111111111111111": [
+   {
+    "chain": "solana",
+    "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "symbol": "Bonk",
+    "name": "Bonk",
+    "decimals": 5,
+    "raw": "15000000000",
+    "amount": "150000",
+    "price": 0.000021,
+    "flagged": false
+   },
+   {
+    "chain": "solana",
+    "address": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+    "symbol": "WIF",
+    "name": "dogwifhat",
+    "decimals": 6,
+    "raw": "900000",
+    "amount": "0.9",
+    "price": 1.6,
+    "flagged": false
+   },
+   {
+    "chain": "solana",
+    "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "symbol": "JUP",
+    "name": "Jupiter",
+    "decimals": 6,
+    "raw": "2100000",
+    "amount": "2.1",
+    "price": 0.55,
+    "flagged": false
+   },
+   {
+    "chain": "solana",
+    "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "symbol": "USDC",
+    "name": "USD Coin",
+    "decimals": 6,
+    "raw": "200000",
+    "amount": "0.2",
+    "price": 1,
+    "flagged": false
+   },
+   {
+    "chain": "solana",
+    "address": "CLA1MsoL4irDropzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+    "symbol": "CLAIM",
+    "name": "claim-solana-airdrop.com",
+    "decimals": 6,
+    "raw": "1000000000",
+    "amount": "1000",
+    "price": null,
+    "flagged": false
+   }
+  ],
+  "0x0000000000000000000000000000000000000e70": []
+ }
+}

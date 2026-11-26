@@ -1,0 +1,46 @@
+{
+  "note": "Plain-English checks Kane CLI runs in a real Chrome. Demo wallets are fixed data, so expected numbers are exact. Never edit a flow just to make it pass: fix the app.",
+  "flows": [
+    {
+      "id": "home",
+      "objective": "Verify the main heading reads 'Your wallet has crumbs. Sweep them into USDC.', that there is a 'Wallet address' input with a 'Scan wallet' button, and that the page says it never asks you to connect or sign anything."
+    },
+    {
+      "id": "bad-address",
+      "objective": "Type 'not-a-wallet' into the 'Wallet address' field and click 'Scan wallet'. Verify a red error message appears saying that isn't a wallet address, and that no 'Sweepable dust' table or 'Ready to sweep' total is shown."
+    },
+    {
+      "id": "demo-total-adds-up",
+      "objective": "Click 'Demo EVM wallet' and wait for the results. Verify the 'Sweepable dust' table has exactly 6 token rows. Read the Value of every row and add them up. Verify that sum equals the table's Total and the 'Ready to sweep' amount, and that both show $11.92."
+    },
+    {
+      "id": "scams-never-sweepable",
+      "objective": "Click 'Demo EVM wallet' and wait for the results. Verify the 'Scam tokens: don't touch' section lists CLAIM and USDT-REWARD. Verify neither CLAIM nor USDT-REWARD appears in the 'Sweepable dust' table and neither has a 'Plan sweep' button. Verify 'Scam tokens flagged' shows 2."
+    },
+    {
+      "id": "chain-filter",
+      "objective": "Click 'Demo EVM wallet' and wait for the results. Under 'Show chains', uncheck 'Polygon'. Verify WETH is no longer in the 'Sweepable dust' table, the table now has 5 rows, and both 'Ready to sweep' and the table Total show $8.62. Then check 'Polygon' again and verify the total is back to $11.92."
+    },
+    {
+      "id": "sweep-plan",
+      "objective": "Click 'Demo EVM wallet' and wait for the results. Click the 'Plan sweep' button on the DEGEN row. Verify a 'Sweep plan' section appears for 812.4 DEGEN on Base showing 'You receive about 4.18 USDC', a network fee, 'You keep $4.17', and the message 'Worth sweeping'. Verify there is a 'Sweep on Jumper' link, and do not click it."
+    },
+    {
+      "id": "thresholds",
+      "objective": "Click 'Demo EVM wallet' and wait for the results. Verify AERO is not in the 'Sweepable dust' table. Change the second dust limit field from 10 to 50 and click 'Scan wallet'. Verify AERO now appears in the 'Sweepable dust' table with a value of $44.80."
+    },
+    {
+      "id": "empty-wallet",
+      "objective": "Click 'Empty wallet' and wait for the results. Verify the message 'No dust found' is shown, 'Ready to sweep' shows $0.00, and no 'Plan sweep' buttons are visible."
+    },
+    {
+      "id": "solana-wallet",
+      "objective": "Click 'Demo Solana wallet' and wait for the results. Verify Bonk, WIF and JUP are in the 'Sweepable dust' table, that 'Show chains' offers only Solana, and that the CLAIM token is listed under 'Scam tokens: don't touch' rather than in the table."
+    },
+    {
+      "id": "live-wallet",
+      "live": true,
+      "objective": "Type the wallet address {LIVE_WALLET} into the 'Wallet address' field and click 'Scan wallet'. Wait up to 30 seconds. Verify the results show this wallet address and the note 'Live data', and that either a 'Sweepable dust' table or the 'No dust found' message is shown. Verify the page shows no error about the server."
+    }
+  ]
+}
