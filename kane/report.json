@@ -1,0 +1,194 @@
+{
+  "at": "2026-11-26T09:22:35.936Z",
+  "url": "http://localhost:3000",
+  "kane": "0.10.9",
+  "results": [
+    {
+      "id": "home",
+      "objective": "Verify the main heading reads 'Your wallet has crumbs. Sweep them into USDC.', that there is a 'Wallet address' input with a 'Scan wallet' button, and that the page says it never asks you to connect or sign anything.",
+      "exit_code": 0,
+      "status": "passed",
+      "reason": "Objective completed",
+      "summary": "Verified that the wallet-sweeping page loaded successfully.\nConfirmed the page headline reads “Your wallet has crumbs. Sweep them into USDC.”\nConfirmed a Wallet address field and a Scan wallet button are available.\nConfirmed the page states that it never asks users to connect or sign anything.",
+      "one_liner": "verified the wallet-sweeping page on localhost",
+      "failed_steps": [],
+      "final_state": {
+        "url": "http://localhost:3000/",
+        "main_heading_text": "Your wallet has crumbs. Sweep them into USDC.",
+        "wallet_address_input_present": "true",
+        "scan_wallet_button_present": "true",
+        "no_connect_or_sign_statement_present": "true"
+      },
+      "test_url": "https://test-manager.lambdatest.com/projects/01M8BFDKJ9PBKQRRR2WMRDR845/test-cases/01M8BGTKWPCMKPCXEC39R16JCQ/dashboard/share/US_73TBWKJ4DWUGPL2OTLXZ6DEVTX0V5BCUOEDZ9XHN5456NORNEXB1ZXKZNWNYM2C4?type=summary&agentView=true&fqdn=summary-page",
+      "session_dir": "/Users/mac/.testmuai/kaneai/sessions/5faa090d-297e-4458-b5f9-01fb89875e20",
+      "credits": 10.3569,
+      "seconds": 26.4
+    },
+    {
+      "id": "bad-address",
+      "objective": "Type 'not-a-wallet' into the 'Wallet address' field and click 'Scan wallet'. Verify a red error message appears saying that isn't a wallet address, and that no 'Sweepable dust' table or 'Ready to sweep' total is shown.",
+      "exit_code": 0,
+      "status": "passed",
+      "reason": "Objective completed",
+      "summary": "You asked to scan the wallet address “not-a-wallet.”\nEntered “not-a-wallet” in the Wallet address field and selected Scan wallet.\nThe page showed a red message stating, “That isn't a wallet address.”\nNo Sweepable dust table or Ready to sweep total was displayed.",
+      "one_liner": "validated an invalid wallet address on the wallet scanner",
+      "failed_steps": [],
+      "final_state": {
+        "url": "http://localhost:3000/",
+        "wallet_address_error_visible": "true",
+        "sweepable_dust_table_visible": "false",
+        "ready_to_sweep_total_visible": "false"
+      },
+      "test_url": null,
+      "session_dir": "/Users/mac/.testmuai/kaneai/sessions/d3537c08-40c1-4f1e-bf43-4f73e95a65a8",
+      "credits": 18.814944999999998,
+      "seconds": 81.2
+    },
+    {
+      "id": "demo-total-adds-up",
+      "objective": "Click 'Demo EVM wallet' and wait for the results. Verify the 'Sweepable dust' table has exactly 6 token rows. Read the Value of every row and add them up. Verify that sum equals the table's Total and the 'Ready to sweep' amount, and that both show $11.92.",
+      "exit_code": 0,
+      "status": "passed",
+      "reason": "Objective completed",
+      "summary": "Selected the Demo EVM wallet and waited for its sweepable-dust results to load.\nConfirmed that the Sweepable dust table contained 6 token rows.\nAdded the values from all table rows for a total of $11.92.\nVerified that the table Total and the Ready to sweep amount both also showed $11.92.",
+      "one_liner": "calculated sweepable dust value on the Demo EVM wallet page",
+      "failed_steps": [],
+      "final_state": {
+        "url": "http://localhost:3000/",
+        "sweepable_dust_token_row_count": "6",
+        "token_value_sum": "$11.92",
+        "table_total_value": "$11.92",
+        "ready_to_sweep_amount": "$11.92"
+      },
+      "test_url": "https://test-manager.lambdatest.com/projects/01M8BFDKJ9PBKQRRR2WMRDR845/test-cases/01M8BH2KPKGB9B2307MT4H0WB1/dashboard/share/US_GCNARK7TT4OC6MP6DUT45JYV6YN3E90SY4VFBA68XDZDIG4JIWPMJODW7T82BOTH?type=summary&agentView=true&fqdn=summary-page",
+      "session_dir": "/Users/mac/.testmuai/kaneai/sessions/9e702fc8-93a5-4210-8c7a-ddef584a6be8",
+      "credits": 32.0416475,
+      "seconds": 91.9
+    },
+    {
+      "id": "scams-never-sweepable",
+      "objective": "Click 'Demo EVM wallet' and wait for the results. Verify the 'Scam tokens: don't touch' section lists CLAIM and USDT-REWARD. Verify neither CLAIM nor USDT-REWARD appears in the 'Sweepable dust' table and neither has a 'Plan sweep' button. Verify 'Scam tokens flagged' shows 2.",
+      "exit_code": 0,
+      "status": "passed",
+      "reason": "Objective completed",
+      "summary": "You asked to open the Demo EVM wallet and view its results.\nThe wallet results identified CLAIM and USDT-REWARD in the “Scam tokens: don't touch” section.\nNeither token appeared in the “Sweepable dust” table or had a “Plan sweep” option.\nThe page showed 2 scam tokens flagged.",
+      "one_liner": "opened the Demo EVM wallet on localhost",
+      "failed_steps": [],
+      "final_state": {
+        "url": "http://localhost:3000/",
+        "scam_tokens_flagged": "2",
+        "scam_tokens_listed": "CLAIM, USDT-REWARD",
+        "claim_in_sweepable_dust": "false",
+        "usdt_reward_in_sweepable_dust": "false"
+      },
+      "test_url": null,
+      "session_dir": "/Users/mac/.testmuai/kaneai/sessions/0b9fe129-0a6b-4592-baeb-171be4ec7e47",
+      "credits": 19.4433075,
+      "seconds": 111.7
+    },
+    {
+      "id": "chain-filter",
+      "objective": "Click 'Demo EVM wallet' and wait for the results. Under 'Show chains', uncheck 'Polygon'. Verify WETH is no longer in the 'Sweepable dust' table, the table now has 5 rows, and both 'Ready to sweep' and the table Total show $8.62. Then check 'Polygon' again and verify the total is back to $11.92.",
+      "exit_code": 0,
+      "status": "passed",
+      "reason": "Objective completed",
+      "summary": "You asked to open the Demo EVM wallet, turn off Polygon in the chain filters, and then turn Polygon back on.\nAfter Polygon was turned off, WETH was removed from the Sweepable dust table; the table showed 5 rows and a total/Ready to sweep amount of $8.62.\nPolygon was turned back on successfully, restoring the Sweepable dust table total to $11.92.",
+      "one_liner": "updated the Polygon chain filter on the Demo EVM wallet",
+      "failed_steps": [],
+      "final_state": {
+        "url": "http://localhost:3000/",
+        "sweepable_dust_table_total": "$11.92",
+        "total_after_polygon_disabled": "$8.62",
+        "ready_to_sweep_after_polygon_disabled": "$8.62",
+        "row_count_after_polygon_disabled": "5"
+      },
+      "test_url": null,
+      "session_dir": "/Users/mac/.testmuai/kaneai/sessions/3bf1380d-d3e4-437a-9f26-03e89af9b68f",
+      "credits": 26.896542500000002,
+      "seconds": 83
+    },
+    {
+      "id": "sweep-plan",
+      "objective": "Click 'Demo EVM wallet' and wait for the results. Click the 'Plan sweep' button on the DEGEN row. Verify a 'Sweep plan' section appears for 812.4 DEGEN on Base showing 'You receive about 4.18 USDC', a network fee, 'You keep $4.17', and the message 'Worth sweeping'. Verify there is a 'Sweep on Jumper' link, and do not click it.",
+      "exit_code": 0,
+      "status": "passed",
+      "reason": "Objective completed",
+      "summary": "You asked to open the Demo EVM wallet and view a sweep plan for the DEGEN balance without carrying out the sweep.\nThe Demo EVM wallet was opened, and the DEGEN row’s Plan sweep option was selected.\nA sweep plan for 812.4 DEGEN on Base was shown, estimating about 4.18 USDC received, with a network fee and $4.17 kept.\nThe plan was marked “Worth sweeping” and included a “Sweep on Jumper” link.\nNo sweep was initiated.",
+      "one_liner": "viewed a DEGEN sweep plan on the Demo EVM wallet",
+      "failed_steps": [],
+      "final_state": {
+        "url": "http://localhost:3000/",
+        "sweep_plan": "Sweep plan: 812.4 DEGEN on Base",
+        "receive_amount": "4.18 USDC",
+        "keep_amount": "$4.17",
+        "sweep_on_jumper_link": "present"
+      },
+      "test_url": "https://test-manager.lambdatest.com/projects/01M8BFDKJ9PBKQRRR2WMRDR845/test-cases/01M8BJ1SDJGPSVSYCXJM1531B8/dashboard/share/US_8NMZW4YKAXRTO19QGZ30ZVR8PETGG14R4OWRY6WVSI3YMDQNWXSWOOEXZXKK7U9Y?type=summary&agentView=true&fqdn=summary-page",
+      "session_dir": "/Users/mac/.testmuai/kaneai/sessions/d0270a21-901c-480b-b159-5012733aad89",
+      "credits": 20.372795,
+      "seconds": 64.4
+    },
+    {
+      "id": "thresholds",
+      "objective": "Click 'Demo EVM wallet' and wait for the results. Verify AERO is not in the 'Sweepable dust' table. Change the second dust limit field from 10 to 50 and click 'Scan wallet'. Verify AERO now appears in the 'Sweepable dust' table with a value of $44.80.",
+      "exit_code": 0,
+      "status": "passed",
+      "reason": "Objective completed",
+      "summary": "Opened the Demo EVM wallet and waited for its scan results.\nConfirmed that AERO was not initially listed in the Sweepable dust table.\nChanged the second dust limit from 10 to 50 and scanned the wallet again.\nAERO then appeared in the Sweepable dust table with a value of $44.80.",
+      "one_liner": "scanned the Demo EVM wallet on localhost",
+      "failed_steps": [],
+      "final_state": {
+        "url": "http://localhost:3000/",
+        "AERO in Sweepable dust table": "present",
+        "AERO sweepable dust value": "$44.80"
+      },
+      "test_url": "https://test-manager.lambdatest.com/projects/01M8BFDKJ9PBKQRRR2WMRDR845/test-cases/01M8BJ5GY0QD746WZ064T1YSW1/dashboard/share/US_5TFQTSJFCH9FZYA0CACRZJFMNUMWROKDAF2FDVO96NVCSTH9KTF0HWND5LKC4WU7?type=summary&agentView=true&fqdn=summary-page",
+      "session_dir": "/Users/mac/.testmuai/kaneai/sessions/5b114961-5316-4f75-9eed-c7a900444550",
+      "credits": 26.47638,
+      "seconds": 104.4
+    },
+    {
+      "id": "empty-wallet",
+      "objective": "Click 'Empty wallet' and wait for the results. Verify the message 'No dust found' is shown, 'Ready to sweep' shows $0.00, and no 'Plan sweep' buttons are visible.",
+      "exit_code": 0,
+      "status": "passed",
+      "reason": "Objective completed",
+      "summary": "You asked to empty the wallet.\nThe Empty wallet action was completed and the results loaded.\nThe wallet showed “No dust found,” with Ready to sweep at $0.00 and no Plan sweep buttons available.",
+      "one_liner": "emptied the wallet on the local wallet page",
+      "failed_steps": [],
+      "final_state": {
+        "url": "http://localhost:3000/",
+        "no_dust_found_message_visible": "true",
+        "ready_to_sweep_amount": "$0.00",
+        "plan_sweep_buttons_visible": "false"
+      },
+      "test_url": "https://test-manager.lambdatest.com/projects/01M8BFDKJ9PBKQRRR2WMRDR845/test-cases/01M8BJB4YKSCVEXABNCKCFRR42/dashboard/share/US_DEWH1KHQW6ZHVAUAHV3KPVRQMVZXHKDNA7ZM3CX5D6X90DIX8JYYO7ESF30KSE72?type=summary&agentView=true&fqdn=summary-page",
+      "session_dir": "/Users/mac/.testmuai/kaneai/sessions/16553501-5e0e-4da6-9855-afb7f4b2f70c",
+      "credits": 18.8652625,
+      "seconds": 80.4
+    },
+    {
+      "id": "solana-wallet",
+      "objective": "Click 'Demo Solana wallet' and wait for the results. Verify Bonk, WIF and JUP are in the 'Sweepable dust' table, that 'Show chains' offers only Solana, and that the CLAIM token is listed under 'Scam tokens: don't touch' rather than in the table.",
+      "exit_code": 0,
+      "status": "passed",
+      "reason": "Objective completed",
+      "summary": "The requested Demo Solana wallet was selected and its results were loaded.\nThe Sweepable dust table included Bonk, WIF, and JUP.\nThe Show chains options listed only Solana.\nCLAIM was shown under “Scam tokens: don't touch” and was not included in the Sweepable dust table.",
+      "one_liner": "loaded Demo Solana wallet results on the local wallet page",
+      "failed_steps": [],
+      "final_state": {
+        "url": "http://localhost:3000/",
+        "bonk_sweepable_dust_listed": "true",
+        "wif_sweepable_dust_listed": "true",
+        "jup_sweepable_dust_listed": "true",
+        "show_chains_options": "[\"Solana\"]",
+        "claim_scam_tokens_listed": "true",
+        "claim_table_listed": "false"
+      },
+      "test_url": "https://test-manager.lambdatest.com/projects/01M8BFDKJ9PBKQRRR2WMRDR845/test-cases/01M8BJETDETYEBHXH0KD5NFSS0/dashboard/share/US_9C77C1EBB5JDW5N7LOYPJ8976ZJQM1GS46N1W8UR4TNJ7S1XL1VOPBKCVMG6Q4R8?type=summary&agentView=true&fqdn=summary-page",
+      "session_dir": "/Users/mac/.testmuai/kaneai/sessions/b18d08b0-2e9f-4dc8-8c4c-5700eb807085",
+      "credits": 19.810335,
+      "seconds": 76.9
+    }
+  ]
+}
